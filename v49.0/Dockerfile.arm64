@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/minecraft-vanilla:1.20.4-arm64@sha256:5694769a72810d9f79819b5b7bf220f3628b6b9b9492253a8a1b65b70e3cf699 AS build
+FROM ghcr.io/dockhippie/minecraft-vanilla:1.20.4-arm64@sha256:6d9e8002ee10fb067fd138a6c9e9f4215da71a3ffc586579ace66c154fbf3dc3 AS build
 
 EXPOSE 25565 25575
 
